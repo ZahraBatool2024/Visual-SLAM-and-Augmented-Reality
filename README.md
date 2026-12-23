@@ -88,7 +88,7 @@ This GIF showcases **feature tracking, camera pose estimation, and 3D AR axes pr
 1. Clone the repository:
 
 ```bash
-git clone https://[https://github.com/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality]
+git clone https://github.com/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality
 cd Visual-SLAM-and-Augmented-Reality
 ```
 
