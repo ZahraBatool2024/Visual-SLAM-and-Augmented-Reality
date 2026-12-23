@@ -1,5 +1,5 @@
 <br>
-<h1 align="center">Visual SLAM with Augmented Reality</h1>
+<h1 align="center">Visual SLAM and Augmented Reality</h1>
 <br>
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square&logo=python&logoColor=white)
@@ -9,7 +9,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-1.26-blue?style=flat-square&logo=numpy&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-![Size](https://img.shields.io/github/repo-size/hamaylzahid/visual-slam-augmented-reality?style=flat-square)
+![Size](https://img.shields.io/github/repo-size/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality?style=flat-square)
 
 This repository demonstrates an **offline monocular Visual SLAM pipeline** implemented using **Python** and **OpenCV**, with **3D augmented reality overlay**. The project combines **computer vision**, **visual odometry**, and **augmented reality (AR)** to simulate ARCore/ARKit functionality using classical CV techniques.
 
@@ -88,8 +88,8 @@ This GIF showcases **feature tracking, camera pose estimation, and 3D AR axes pr
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/hamaylzahid/visual-slam-augmented-reality.git
-cd visual-slam-augmented-reality
+git clone https://[https://github.com/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality]
+cd Visual-SLAM-and-Augmented-Reality
 ```
 
 2.Install dependencies:
@@ -140,10 +140,10 @@ The processed output will show **tracked features, camera motion, and 3D AR axes
 
 
 <p align="center">
-  <a href="https://github.com/hamaylzahid/visual-slam-augmented-reality/stargazers">
+  <a href="https://github.com/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality/stargazers">
     <img src="https://img.shields.io/badge/Star%20This%20Project-Give%20a%20Star-yellow?style=for-the-badge&logo=github" alt="Star Badge">
   </a>
-  <a href="https://github.com/hamaylzahid/visual-slam-augmented-reality/pulls">
+  <a href="https://github.com/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality/pulls">
     <img src="https://img.shields.io/badge/Contribute-Pull%20Requests%20Welcome-2ea44f?style=for-the-badge&logo=github" alt="PR Badge">
   </a>
 </p>
@@ -166,19 +166,19 @@ The processed output will show **tracked features, camera motion, and 3D AR axes
 </p>
 
 <p align="center">
-  <a href="https://github.com/hamaylzahid">
-    <img src="https://img.shields.io/badge/GitHub-%40hamaylzahid-181717?style=flat-square&logo=github" alt="GitHub">
+  <a href="https://github.com/ZahraBatool2024">
+    <img src="https://img.shields.io/badge/GitHub-%40ZahraBatool-181717?style=flat-square&logo=github" alt="GitHub">
   </a>
   &nbsp;•&nbsp;
-  <a href="mailto:maylzahid588@gmail.com">
+  <a href="mailto:zahraishaq2004@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=flat-square&logo=gmail&logoColor=white" alt="Email">
   </a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/hamaylzahid/visual-slam-augmented-reality">
+  <a href="https://github.com/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality">
     <img src="https://img.shields.io/badge/Repo-Link-blueviolet?style=flat-square&logo=github" alt="Repo">
   </a>
   <br>
-  <a href="https://github.com/hamaylzahid/visual-slam-augmented-reality/fork">
+  <a href="https://github.com/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality/fork">
     <img src="https://img.shields.io/badge/Fork%20This%20Project-Contribute%20to%20SLAM-2ea44f?style=flat-square&logo=github" alt="Fork">
   </a>
 </p>
