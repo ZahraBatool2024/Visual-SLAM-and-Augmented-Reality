@@ -2,6 +2,7 @@
 <h1 align="center">Visual SLAM and Augmented Reality</h1>
 <br>
 
+  
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square&logo=python&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange?style=flat-square&logo=jupyter&logoColor=white)
 ![Open3D](https://img.shields.io/badge/Open3D-0.17-purple?style=flat-square)
@@ -9,7 +10,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-1.26-blue?style=flat-square&logo=numpy&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-![Size](https://img.shields.io/github/repo-size/ZahraBatool2024/Visual-SLAM-and-Augmented-Reality?style=flat-square)
+
 
 This repository demonstrates an **offline monocular Visual SLAM pipeline** implemented using **Python** and **OpenCV**, with **3D augmented reality overlay**. The project combines **computer vision**, **visual odometry**, and **augmented reality (AR)** to simulate ARCore/ARKit functionality using classical CV techniques.
 
